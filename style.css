@@ -152,3 +152,27 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* Logo styles */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    height: 100px;          /* Adjust this value if you want it bigger/smaller */
+    width: auto;
+    object-fit: contain;
+}
+
+/* Optional: make the logo look better on dark header */
+.header {
+    background-color: #111;   /* or keep your existing background */
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #fff;
+}
